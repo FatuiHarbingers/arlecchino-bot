@@ -4760,12 +4760,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:^5.12.0, undici@npm:^5.13.0, undici@npm:^5.19.1, undici@npm:^5.20.0":
+"undici@npm:^5.12.0, undici@npm:^5.13.0, undici@npm:^5.20.0":
   version: 5.20.0
   resolution: "undici@npm:5.20.0"
   dependencies:
     busboy: ^1.6.0
   checksum: 25412a785b2bd0b12f0bb0ec47ef00aa7a611ca0e570cb7af97cffe6a42e0d78e4b15190363a43771e9002defc3c6647c1b2d52201b3f64e2196819db4d150d3
+  languageName: node
+  linkType: hard
+
+"undici@npm:^6.0.0":
+  version: 6.29.2
+  resolution: "undici@npm:6.29.2"
+  checksum: 4b45504b491fabb7205efdae0e6c566dcf6bc23468acc789b3a360631459895200b62a18d8a1851716dc7e66bdcdd399ca52251937b9bd7986be9edd7592881f
   languageName: node
   linkType: hard
 
@@ -4913,7 +4920,7 @@ __metadata:
     rimraf: ^4.1.2
     ts-dotenv: ^0.9.0
     typescript: ^4.9.4
-    undici: ^5.19.1
+    undici: ^6.0.0
   languageName: unknown
   linkType: soft
 
